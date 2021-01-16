@@ -1,4 +1,3 @@
-
 Query:
 
 [<img alt="Counter-Strike" src="https://steamcdn-a.akamaihd.net/steam/apps/10/library_600x900.jpg" width="150">](https://store.steampowered.com/app/10)
