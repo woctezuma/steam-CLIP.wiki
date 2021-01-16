@@ -1051,4 +1051,3 @@ Query:
 
 [<img alt="The Six Dragons" src="https://steamcdn-a.akamaihd.net/steam/apps/749950/library_600x900.jpg" width="150">](https://store.steampowered.com/app/749950)[<img alt="SLAYERS FOR HIRE" src="https://steamcdn-a.akamaihd.net/steam/apps/1070150/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1070150)[<img alt="Kyn" src="https://steamcdn-a.akamaihd.net/steam/apps/314560/library_600x900.jpg" width="150">](https://store.steampowered.com/app/314560)[<img alt="Slay Together" src="https://steamcdn-a.akamaihd.net/steam/apps/892510/library_600x900.jpg" width="150">](https://store.steampowered.com/app/892510)[<img alt="Steamhounds" src="https://steamcdn-a.akamaihd.net/steam/apps/1052450/library_600x900.jpg" width="150">](https://store.steampowered.com/app/1052450)
 
-
